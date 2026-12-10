@@ -27,7 +27,7 @@ There are **two separate script editions**. Choose the one intended for your GPU
 | **6 GB GPU edition** | GPUs with approximately 6 GB of dedicated VRAM; conservative inference sizing for playback alongside filters such as Anime4K. | The documented v16.68 profile below was tested on an **RTX 3060 Laptop GPU (75 W) + Intel i7-11800H**, with Anime4K. It uses a static-lane height cap of 832 and a 47.04 MP/s static-lane budget ceiling. |
 | **Mid/High-End GPU edition** | Systems with more GPU compute and memory headroom. | Use the separate Mid/High-End `.vpy` supplied in the repository. Follow that file's own Quick Config and comments for its exact model, resolution, and budget defaults. Do not assume the 6 GB edition's limits or measured performance apply to it. |
 
-**Important distinction:** the 6 GB profile is a tested configuration, not a universal guarantee for every 6 GB GPU. Results also depend on GPU power limits, driver/TensorRT versions, mpv, source resolution, and other GPU filters. The Mid/High-End edition's precise hardware floor and benchmark figures are not specified here; use its own script configuration rather than guessing.
+**Important distinction:** the 6 GB profile is a tested configuration, not a universal guarantee for every 6 GB GPU. Results also depend on GPU power limits, driver/TensorRT versions, mpv, source resolution, and other GPU filters. The Mid/High-End edition's precise hardware floor and benchmark figures are not specified here.
 
 ---
 
