@@ -6,7 +6,7 @@ profile-restore=copy
 hwdec=no
 
 # 1. NeoRTX Cadence-Aware 2x RIFE (Zero-GIL Akarin + TensorRT)
-vf=vapoursynth="~~/vs/NeoRTX-rife_v4_26-x2-rife_v2-v16_68.vpy":buffered-frames=24:concurrent-frames=6
+vf=vapoursynth="~~/vs/NeoRTX-rife_v4_26-x2-rife_v2-v16_68.vpy":buffered-frames=24:concurrent-frames=16
 
 # 2. Anime4K Modern 1080p (HQ)
 # glsl-shaders="~~/shaders/Anime4K_Clamp_Highlights.glsl;~~/shaders/Anime4K_Restore_CNN_VL.glsl;~~/shaders/Anime4K_Upscale_CNN_x2_VL.glsl;~~/shaders/Anime4K_AutoDownscalePre_x2.glsl;~~/shaders/Anime4K_AutoDownscalePre_x4.glsl;~~/shaders/Anime4K_Upscale_CNN_x2_M.glsl"
@@ -36,9 +36,9 @@ d3d11-flip=yes
 d3d11-sync-interval=1
 d3d11-exclusive-fs=no
 d3d11-output-format=rgb10_a2
-swapchain-depth=4
-zimg-threads=6
-vd-lavc-threads=4
+swapchain-depth=6
+zimg-threads=4
+vd-lavc-threads=2
 cache-pause=no
 vd-queue-enable=yes
 vd-queue-max-bytes=512MiB
