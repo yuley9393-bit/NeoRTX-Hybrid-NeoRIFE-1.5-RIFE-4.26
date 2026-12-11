@@ -16,7 +16,9 @@ NeoRTX combines **NeoRIFE 1.5** (`vsmlrt.inference`) with **RIFE v4.26 / v4.25 L
 >
 > This is a critical runtime requirement for the current graph, especially the SlowPanWalk look-ahead path. Too-small buffering can cause VapourSynth/mpv crashes or severe frame drops. The older `buffered-frames=4:concurrent-frames=4` example is obsolete. The v16.68 source comments report that 20 buffered frames dropped frames, while 24 was tested cleanly. Keep `concurrent-frames=8` as shown.
 
----
+---**Important (`mpv.conf`):** Set **`video-sync=display-resample-desync`** instead of `display-resample`.
+>
+> `display-resample` keeps video strictly locked to the audio clock, so whenever TensorRT and Anime4K hit a heavy scene transition, `mpv` drops bursts of frames just to catch back up to the audio timestamp. `display-resample-desync` keeps smooth `48 fps`without dumping frames on brief GPU spikes.
 
 ## Choose the correct GPU edition
 
