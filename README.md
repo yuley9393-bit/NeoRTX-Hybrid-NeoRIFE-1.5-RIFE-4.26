@@ -234,4 +234,4 @@ With `GpuBudgetMPs = 48.0` and `BudgetHeadroom = 0.98`, the effective ceiling is
 
 **Development principle:** preserve anime's authored timing, reconstruct only where the source supports it, protect original lineart, and avoid spending GPU inference on frames that should remain source copies.
 
-**More correct motion. Fewer hallucinations. Better anime interpolation.**
+
