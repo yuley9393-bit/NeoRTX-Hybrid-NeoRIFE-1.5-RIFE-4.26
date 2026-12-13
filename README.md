@@ -8,10 +8,10 @@ NeoRTX combines **NeoRIFE 1.5** (`vsmlrt.inference`) with **RIFE v4.26 / v4.25 L
 > [!IMPORTANT]
 > ## Required mpv buffering — do not use the old `4:4` setting
 >
-> Use **`buffered-frames=24:concurrent-frames=8`** in the mpv VapourSynth filter options.
+> Use **`buffered-frames=24:concurrent-frames=8 or buffered-frames=8:concurrent-frames=24`** in the mpv VapourSynth filter options.
 >
 > ```ini
-> vf=vapoursynth="~~/vs/NeoRTX-rife_v4_26-x2-rife_v2-v16_68.vpy":buffered-frames=24:concurrent-frames=8
+> vf=vapoursynth="~~/vs/HYBRID_MQ.vpy":buffered-frames=24:concurrent-frames=8
 > ```
 >
 > This is a critical runtime requirement for the current graph, especially the SlowPanWalk look-ahead path. Too-small buffering can cause VapourSynth/mpv crashes or severe frame drops. The older `buffered-frames=4:concurrent-frames=4` example is obsolete. The v16.68 source comments report that 20 buffered frames dropped frames, while 24 was tested cleanly. Keep `concurrent-frames=8` as shown.
